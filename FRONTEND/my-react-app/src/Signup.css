@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    background-color: #0b0e14;
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+.signup-container {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0b0e14; 
+}
+.main-card {
+    display: flex;
+    width: 950px;
+    height: 550px;
+    background: #161b22;
+    border-radius: 30px;
+    border: 1px solid #30363d;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+}
+.design-section {
+    flex: 1.3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #1a202c, #0b0e14);
+    position: relative;
+}
+
+.outer-ring {
+    width: 320px;
+    height: 320px;
+    border: 3px solid #f39c12; 
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 30px rgba(243, 156, 18, 0.2);
+}
+
+.inner-avatar-area {
+    text-align: center;
+}
+
+.inner-avatar-area img {
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid #00d4ff;
+    padding: 5px;
+}
+
+.skills-text {
+    color: white;
+    font-size: 18px;
+    margin-top: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.skills-text span {
+    color: #f39c12;
+    font-size: 24px;
+}
+.tech-node {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    background: #0b0e14;
+    border: 2px solid #00d4ff; 
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #00d4ff;
+    font-weight: bold;
+    font-size: 12px;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+    transition: 0.3s;
+}
+
+.tech-node:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.7);
+}
+.node-1 { top: -25px; left: 50%; transform: translateX(-50%); } 
+.node-2 { top: 35px; right: -15px; } 
+.node-3 { bottom: 35px; right: -15px; } 
+.node-4 { bottom: -25px; left: 50%; transform: translateX(-50%); } 
+.node-5 { bottom: 35px; left: -15px; } 
+.node-6 { top: 35px; left: -15px; } 
+.form-section {
+    flex: 1;
+    padding: 60px 40px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand-name {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.brand-name span {
+    color: #f39c12;
+}
+
+.form-sub {
+    color: #8b949e;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.field-box {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.field-box input {
+    width: 100%;
+    padding: 14px;
+    background: #0b0e14;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+.field-box input:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+}
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(90deg, #f39c12, #e67e22);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+    box-shadow: 0 10px 20px rgba(243, 156, 18, 0.3);
+    transition: 0.3s;
+}
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 25px rgba(243, 156, 18, 0.5);
+}
+.login-link-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #8b949e;
+    font-size: 14px;
+}
+.login-link-text span {
+    color: #00d4ff;
+    cursor: pointer;
+    text-decoration: underline;
+    font-weight: bold;
+}
